@@ -98,7 +98,7 @@ input, select, textarea {
 	}
 
 	body {
-		background: #312450;
+		background: #1B4D37;
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
@@ -3907,3 +3907,33 @@ input, select, textarea {
 			}
 
 		}
+
+/* Keep sidebar untouched; color each spotlight row differently */
+.spotlights > section:nth-child(1) > .content {
+	background-color: #1e293b !important; /* slate */
+}
+
+.spotlights > section:nth-child(2) > .content {
+	background-color: #134e4a !important; /* deep teal */
+}
+
+.spotlights > section:nth-child(3) > .content {
+	background-color: #312e81 !important; /* indigo */
+}
+
+.spotlights > section:nth-child(4) > .content {
+	background-color: #4c1d95 !important; /* violet */
+}
+
+/* Optional: give wrapper sections distinct colors too */
+#wrapper > section.wrapper.style1 {
+	background-color: #0f172a !important;
+}
+
+#wrapper > section.wrapper.style2 {
+	background-color: #1e1b4b !important;
+}
+
+#wrapper > section.wrapper.style3 {
+	background-color: #172554 !important;
+}
