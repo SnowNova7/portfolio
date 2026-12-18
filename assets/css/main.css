@@ -3983,3 +3983,29 @@ input, select, textarea {
 		max-width: 240px;
 	}
 }
+/* Make Academic Background (#one) span full width */
+#one.spotlights > section {
+	display: flex;
+	flex-direction: column;
+}
+
+#one.spotlights > section > .image {
+	width: 100%;
+	max-height: 320px;
+	overflow: hidden;
+}
+
+#one.spotlights > section > .image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#one.spotlights > section > .content {
+	width: 100%;
+}
+
+#one.spotlights > section > .content > .inner {
+	max-width: 100%;
+	width: 100%;
+}
