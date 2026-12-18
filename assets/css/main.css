@@ -418,3 +418,129 @@ footer ul.menu { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: 0.88rem
 	.spotlights > section .image { flex: none; width: 100%; }
 	.spotlights > section .content { padding: 2rem 1.5rem; }
 }
+
+/* === CSA30203 Portfolio Overrides (paste at bottom of main.css) === */
+#sidebar,
+#footer {
+	background: #1B4D37 !important;
+	color: #FFFFFF !important;
+}
+#intro  { background: #A978AA !important; color: #FFFFFF !important; }
+#one    { background: #C8D9A6 !important; color: #1A241F !important; }
+#two    { background: #A8DEE3 !important; color: #1A241F !important; }
+#three  { background: #C2B08A !important; color: #1A241F !important; }
+#four   { background: #8F5B56 !important; color: #FFFFFF !important; }
+#five   { background: #9E8F6E !important; color: #1A241F !important; }
+#six    { background: #C67F7A !important; color: #1A241F !important; }
+#seven  { background: #A96A66 !important; color: #FFFFFF !important; }
+#eight  { background: #C8D9A6 !important; color: #1A241F !important; }
+#nine   { background: #C2B08A !important; color: #1A241F !important; }
+
+#one h2, #one h3, #one p, #one li,
+#two h2, #two h3, #two p, #two li,
+#three h2, #three h3, #three p, #three li,
+#five h2, #five h3, #five p, #five li,
+#six h2, #six h3, #six p, #six li,
+#eight h2, #eight h3, #eight p, #eight li,
+#nine h2, #nine h3, #nine p, #nine li {
+	color: #1A241F !important;
+}
+#intro h1, #intro p, #intro strong,
+#four h2, #four h3, #four p, #four li,
+#seven h2, #seven h3, #seven p, #seven li {
+	color: #FFFFFF !important;
+}
+
+#two.spotlights > .inner,
+#two .career-intro-strip {
+	background: #9E8F6E !important;
+	color: #1A241F !important;
+	padding: 2.5rem 3rem 1.75rem !important;
+}
+
+#five table, #six table { background: rgba(255, 255, 255, 0.78) !important; color: #1A241F !important; }
+#five th, #six th { background: #1B4D37 !important; color: #FFFFFF !important; }
+#five td, #six td { color: #1A241F !important; }
+
+.intro-split {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2.5rem;
+}
+.intro-text { flex: 1 1 0; min-width: 0; }
+.intro-photo { flex: 0 0 230px; }
+.intro-photo img {
+	width: 230px;
+	height: 230px;
+	object-fit: cover;
+	object-position: top center;
+	border-radius: 12px;
+	border: 2px solid rgba(255, 255, 255, 0.35);
+	box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+	display: block;
+}
+
+#two.spotlights > section .image { width: 260px; max-width: 32%; }
+#two.spotlights > section .image img { height: 210px; object-fit: cover; }
+
+.evidence-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 1.35rem;
+	margin: 1rem 0 2.25rem;
+}
+.evidence-card {
+	margin: 0;
+	background: rgba(255, 255, 255, 0.72);
+	border: 1px solid rgba(26, 36, 31, 0.18);
+	border-radius: 8px;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+.evidence-card > img {
+	width: 100%;
+	height: 165px;
+	object-fit: contain;
+	background: rgba(27, 77, 55, 0.12);
+	padding: 0.45rem;
+	display: block;
+}
+.evidence-thumbs {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.35rem;
+	padding: 0.45rem;
+	background: rgba(27, 77, 55, 0.12);
+}
+.evidence-thumbs img {
+	width: 100%;
+	height: 135px;
+	object-fit: contain;
+	background: rgba(255, 255, 255, 0.65);
+	display: block;
+}
+.evidence-card figcaption {
+	padding: 0.9rem 1.05rem 1.1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+}
+.evidence-card figcaption strong { color: #1A241F !important; font-size: 0.96rem; }
+.evidence-card figcaption span { color: rgba(26, 36, 31, 0.88) !important; font-size: 0.86rem; line-height: 1.5; }
+
+#seven .reflection-item {
+	padding: 0.9rem 1.15rem;
+	margin-bottom: 0.85rem;
+	border-left: 3px solid #A8DEE3;
+	background: rgba(255, 255, 255, 0.14);
+	border-radius: 0 6px 6px 0;
+}
+#seven .reflection-item:last-child { margin-bottom: 0; }
+
+@media screen and (max-width: 980px) {
+	.intro-split { flex-direction: column-reverse; align-items: flex-start; }
+	.intro-photo, .intro-photo img { width: 180px; height: 180px; }
+	#two.spotlights > section .image { width: 100%; max-width: 100%; }
+}
