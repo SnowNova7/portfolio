@@ -740,3 +740,207 @@ footer ul.menu { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: 0.88rem
 	.intro-photo, .intro-photo img { width: 175px; height: 175px; }
 	#two.spotlights > section .image { width: 100%; max-width: 100%; }
 }
+
+/* === CSA30203 Coordinated Botanical-Stone Palette (paste at bottom of main.css) === */
+:root {
+	--forest: #1B4D37;
+	--sage-accent: #C7CFC0;
+	--ink-dark: #1E2722;
+	--ink-dark-soft: rgba(30, 39, 34, 0.78);
+	--ink-light: #F4F1EB;
+	--ink-light-soft: rgba(244, 241, 235, 0.86);
+	--card-light: rgba(244, 241, 235, 0.74);
+	--card-dark: rgba(244, 241, 235, 0.1);
+	--hairline-dark: rgba(30, 39, 34, 0.13);
+	--hairline-light: rgba(244, 241, 235, 0.18);
+}
+
+#sidebar,
+#footer {
+	background: var(--forest) !important;
+	color: var(--ink-light) !important;
+}
+
+#sidebar nav a:hover,
+#sidebar nav a.active {
+	color: var(--ink-light) !important;
+	border-left-color: var(--sage-accent) !important;
+}
+
+/* Coordinated low-chroma rhythm */
+#intro  { background: #EAE5DC !important; color: var(--ink-dark) !important; }
+#one    { background: #C7CFC0 !important; color: var(--ink-dark) !important; }
+#two    { background: #A6B5B0 !important; color: var(--ink-dark) !important; }
+#three  { background: #EAE5DC !important; color: var(--ink-dark) !important; }
+#four   { background: #5B4F58 !important; color: var(--ink-light) !important; }
+#five   { background: #D8D2C5 !important; color: var(--ink-dark) !important; }
+#six    { background: #B9A3A0 !important; color: var(--ink-dark) !important; }
+#seven  { background: #6B5350 !important; color: var(--ink-light) !important; }
+#eight  { background: #C7CFC0 !important; color: var(--ink-dark) !important; }
+#nine   { background: #EAE5DC !important; color: var(--ink-dark) !important; }
+
+/* Typography contrast */
+#intro h1, #intro h2, #intro h3, #intro p, #intro li, #intro strong,
+#one h2, #one h3, #one p, #one li,
+#two h2, #two h3, #two p, #two li,
+#three h2, #three h3, #three p, #three li,
+#five h2, #five h3, #five p, #five li,
+#six h2, #six h3, #six p, #six li,
+#eight h2, #eight h3, #eight p, #eight li,
+#nine h2, #nine h3, #nine p, #nine li {
+	color: var(--ink-dark) !important;
+}
+
+#four h2, #four h3, #four p, #four li,
+#seven h2, #seven h3, #seven p, #seven li,
+#footer p, #footer li, #footer a {
+	color: var(--ink-light) !important;
+}
+
+/* Eliminate Section (b) blank spotlight gap */
+#two.spotlights > .inner,
+#two .career-intro-strip {
+	background: #D8D2C5 !important;
+	color: var(--ink-dark) !important;
+	padding: 2.5rem 3rem 1.75rem !important;
+}
+
+/* Cards & Feature Panels */
+.features > section {
+	background: var(--card-light) !important;
+	border: 1px solid var(--hairline-dark) !important;
+	border-radius: 10px;
+}
+
+#four .features > section {
+	background: var(--card-dark) !important;
+	border-color: var(--hairline-light) !important;
+}
+
+.features .icon.major {
+	background: var(--forest) !important;
+	color: var(--ink-light) !important;
+}
+
+/* Tables (Sections e & f) */
+#five table, #six table {
+	background: rgba(244, 241, 235, 0.85) !important;
+	color: var(--ink-dark) !important;
+	border-radius: 10px;
+	overflow: hidden;
+}
+#five th, #six th {
+	background: var(--forest) !important;
+	color: var(--ink-light) !important;
+}
+#five td, #six td {
+	color: var(--ink-dark) !important;
+	border-bottom-color: var(--hairline-dark) !important;
+}
+#five tbody tr:nth-child(even),
+#six tbody tr:nth-child(even) {
+	background: rgba(27, 77, 55, 0.04) !important;
+}
+
+/* Intro & Spotlight Image Sizing */
+.intro-split {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2.5rem;
+}
+.intro-text { flex: 1 1 0; min-width: 0; }
+.intro-photo { flex: 0 0 220px; }
+.intro-photo img {
+	width: 220px;
+	height: 220px;
+	object-fit: cover;
+	object-position: top center;
+	border-radius: 12px;
+	border: 3px solid var(--forest);
+	box-shadow: 0 12px 26px rgba(27, 77, 55, 0.16);
+	display: block;
+}
+
+#two.spotlights > section .image { width: 255px; max-width: 32%; }
+#two.spotlights > section .image img { height: 205px; object-fit: cover; }
+
+/* Evidence Gallery (Section h) */
+.evidence-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 1.35rem;
+	margin: 1rem 0 2.25rem;
+}
+.evidence-card {
+	margin: 0;
+	background: var(--card-light);
+	border: 1px solid var(--hairline-dark);
+	border-radius: 10px;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+.evidence-card > img {
+	width: 100%;
+	height: 165px;
+	object-fit: contain;
+	background: rgba(27, 77, 55, 0.08);
+	padding: 0.45rem;
+	display: block;
+}
+.evidence-thumbs {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.35rem;
+	padding: 0.45rem;
+	background: rgba(27, 77, 55, 0.08);
+}
+.evidence-thumbs img {
+	width: 100%;
+	height: 135px;
+	object-fit: contain;
+	background: rgba(244, 241, 235, 0.78);
+	display: block;
+}
+.evidence-card figcaption {
+	padding: 0.9rem 1.05rem 1.1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+}
+.evidence-card figcaption strong { color: var(--ink-dark) !important; font-size: 0.96rem; }
+.evidence-card figcaption span { color: var(--ink-dark-soft) !important; font-size: 0.86rem; line-height: 1.5; }
+
+/* Reflection Cards (Section g) */
+#seven .reflection-item {
+	padding: 0.95rem 1.2rem;
+	margin-bottom: 0.85rem;
+	border-left: 3px solid var(--sage-accent);
+	background: var(--card-dark);
+	border-radius: 0 8px 8px 0;
+}
+#seven .reflection-item:last-child { margin-bottom: 0; }
+
+/* Buttons */
+.button {
+	border-color: var(--forest) !important;
+	color: var(--forest) !important;
+	border-radius: 999px;
+}
+#four .button, #seven .button {
+	border-color: var(--ink-light) !important;
+	color: var(--ink-light) !important;
+}
+.button:hover {
+	background: rgba(27, 77, 55, 0.1) !important;
+}
+#four .button:hover, #seven .button:hover {
+	background: rgba(244, 241, 235, 0.14) !important;
+}
+
+@media screen and (max-width: 980px) {
+	.intro-split { flex-direction: column-reverse; align-items: flex-start; }
+	.intro-photo, .intro-photo img { width: 175px; height: 175px; }
+	#two.spotlights > section .image { width: 100%; max-width: 100%; }
+}
