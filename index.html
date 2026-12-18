@@ -11,6 +11,124 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Layout & compact image polish */
+			.intro-split {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 2.5rem;
+			}
+			.intro-text {
+				flex: 1 1 0;
+				min-width: 0;
+			}
+			.intro-photo {
+				flex: 0 0 230px;
+			}
+			.intro-photo img {
+				width: 230px;
+				height: 230px;
+				object-fit: cover;
+				object-position: top center;
+				border-radius: 12px;
+				border: 2px solid rgba(255, 255, 255, 0.25);
+				box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+				display: block;
+			}
+
+			/* Compact spotlight images in Section (b) */
+			#two.spotlights > section .image {
+				width: 260px;
+				max-width: 32%;
+			}
+			#two.spotlights > section .image img {
+				height: 210px;
+				object-fit: cover;
+			}
+
+			/* Section (h) Evidence Grid */
+			.evidence-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+				gap: 1.35rem;
+				margin: 1rem 0 2.25rem;
+			}
+			.evidence-card {
+				margin: 0;
+				background: rgba(255, 255, 255, 0.06);
+				border: 1px solid rgba(255, 255, 255, 0.16);
+				border-radius: 8px;
+				overflow: hidden;
+				display: flex;
+				flex-direction: column;
+			}
+			.evidence-card > img {
+				width: 100%;
+				height: 165px;
+				object-fit: contain;
+				background: rgba(0, 0, 0, 0.28);
+				padding: 0.45rem;
+				display: block;
+			}
+			.evidence-thumbs {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 0.35rem;
+				padding: 0.45rem;
+				background: rgba(0, 0, 0, 0.28);
+			}
+			.evidence-thumbs img {
+				width: 100%;
+				height: 135px;
+				object-fit: contain;
+				background: rgba(0, 0, 0, 0.2);
+				display: block;
+			}
+			.evidence-card figcaption {
+				padding: 0.9rem 1.05rem 1.1rem;
+				display: flex;
+				flex-direction: column;
+				gap: 0.3rem;
+			}
+			.evidence-card figcaption strong {
+				color: #ffffff;
+				font-size: 0.96rem;
+			}
+			.evidence-card figcaption span {
+				font-size: 0.86rem;
+				line-height: 1.5;
+				opacity: 0.92;
+			}
+
+			/* Subtle spacing for reflection items */
+			#seven .reflection-item {
+				padding: 0.9rem 1.15rem;
+				margin-bottom: 0.85rem;
+				border-left: 3px solid rgba(255, 255, 255, 0.35);
+				background: rgba(255, 255, 255, 0.04);
+				border-radius: 0 6px 6px 0;
+			}
+			#seven .reflection-item:last-child {
+				margin-bottom: 0;
+			}
+
+			@media screen and (max-width: 980px) {
+				.intro-split {
+					flex-direction: column-reverse;
+					align-items: flex-start;
+				}
+				.intro-photo,
+				.intro-photo img {
+					width: 180px;
+					height: 180px;
+				}
+				#two.spotlights > section .image {
+					width: 100%;
+					max-width: 100%;
+				}
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -41,16 +159,16 @@
 					<section id="intro" class="wrapper style1 fullscreen fade-up">
 						<div class="inner intro-split">
 							<div class="intro-text">
-							<h1>CSA30203 Network Security E-Portfolio</h1>
-							<p>Hello! I am Alyaa Maisarah (082783), a computer science student majoring in Software Development. Through coursework and team projects, I have developed web and mobile applications and participated in programs including the Big Data Engineering Workshop and GNOME Asia Summit 2026. Throught numerous participations, i was able to hone my communication and problem-solving skills.</p>
-							<p><strong>There are a few computing areas that interests me which are Software Development, Data Analytics and Digital Investigation.This portfolio will explore the possible career and my personal development plan for it.</strong></p>
-							<ul class="actions">
-								<li><a href="#one" class="button scrolly">Start Portfolio</a></li>
-							</ul>
+								<h1>CSA30203 Network Security E-Portfolio</h1>
+								<p>Hello! I am Alyaa Maisarah (082783), a computer science student majoring in Software Development. Through coursework and team projects, I have developed web and mobile applications and participated in programs including the Big Data Engineering Workshop and GNOME Asia Summit 2026. Through numerous participations, I was able to hone my communication and problem-solving skills.</p>
+								<p><strong>There are a few computing areas that interest me—Software Development, Data Analytics, and Digital Investigation. This portfolio explores my career options and personal development plan.</strong></p>
+								<ul class="actions">
+									<li><a href="#one" class="button scrolly">Start Portfolio</a></li>
+								</ul>
 							</div>
-								<div class="intro-photo">
-									<img src="images/dekan sarah.jpeg" alt="Alyaa Maisarah" />
-								</div>
+							<div class="intro-photo">
+								<img src="images/dekan sarah.jpeg" alt="Alyaa Maisarah" />
+							</div>
 						</div>
 					</section>
 
@@ -59,12 +177,12 @@
 						<section>
 							<div class="content">
 								<div class="inner">
-									<h2> MY ACADEMIC BACKGROUND &amp; CAREER DIRECTION</h2>
-									<p><strong>Current Academic Background:</strong> Final Year Student in Bachelor of Science Computer (Software Deveopment). Relevant coursework includes Computer Networking, Operating System, Software Project Management, Web and Mobile Application Development and Software Testing.</p>
-									<p><strong>Computing Areas &amp; Work That Interest Me:</strong> Developing web and mobile applications , working with data analytics and understanding digital investigation and threats.</p>
-									<p><strong>Existing Technical:</strong> Java, C++, PHP (CodeIgniter 4), Dart (Flutter), HTML/CSS/JavaScript, SQL (MySQL), and Firebase.</p>
-									<p><strong>Personal Skills:</strong> Able to solve problems critically, work across multiple-member group projects and structured project tracking.</p>
-									<p><strong>Initial Aspiration:</strong> To start as a software developer who build reliable applications while growing to specialise more in security or data-focused roles.</p>
+									<h2>a) My Academic Background &amp; Career Direction</h2>
+									<p><strong>Current Academic Background:</strong> Final Year Student in Bachelor of Computer Science (Software Development). Relevant coursework includes Computer Networking, Operating Systems, Software Project Management, Web and Mobile Application Development, and Software Testing.</p>
+									<p><strong>Computing Areas &amp; Work That Interest Me:</strong> Developing web and mobile applications, working with data analytics, and understanding digital investigation and threats.</p>
+									<p><strong>Existing Technical Skills:</strong> Java, C++, PHP (CodeIgniter 4), Dart (Flutter), HTML/CSS/JavaScript, SQL (MySQL), and Firebase.</p>
+									<p><strong>Personal Skills:</strong> Able to solve problems critically, work across multi-member group projects, and maintain structured project tracking.</p>
+									<p><strong>Initial Aspiration:</strong> To start as a software developer who builds reliable applications while growing to specialize more in security- or data-focused roles.</p>
 									<ul class="actions">
 										<li><a href="#two" class="button scrolly">Next: Career Exploration</a></li>
 									</ul>
@@ -74,84 +192,85 @@
 					</section>
 
 				<!-- (b) Career Exploration (3 pathways) -->
-				<section id="two" class="wrapper style3 spotlights">
-					<div class="inner" style="padding-bottom: 1em;">
-						<h2> CAREER EXPLORATION</h2>
-						<p>Exploring three security-related computing career pathways, their requirements, and how they align with my background.</p>
-					</div>
-				
-					<!-- Pathway 1 -->
-					<section>
-						<a href="#two" class="image"><img src="images/career-dev.jpg" alt="Secure Software Developer" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h3>Pathway 1: Secure Software Developer</h3>
-								<ul>
-									<li><strong>Responsibilities:</strong> Designing and developing security-focused software applications to protect systems against cyber attacks, including authorization and encryption.</li>
-									<li><strong>Technical Skills:</strong> Core software development, threat modelling, secure coding, and data security.</li>
-									<li><strong>Personal Skills:</strong> Continuous learning to keep up with new threats, cross-team collaboration, and critical thinking.</li>
-									<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Computer Science, Secure Software Development/Design certifications, and Cyber Secure Software Developer Certificate.</li>
-									<li><strong>Possible Industries:</strong> Cybersecurity, Healthcare &amp; Biotech, and Banking.</li>
-									<li><strong>Career Progression:</strong> Junior Developer (basic secure coding &amp; bug fixes) &rarr; Mid-Level (handle security &amp; code reviews) &rarr; Senior (threat modeling &amp; CI/CD checks) &rarr; Application Security Architect.</li>
-								</ul>
-							</div>
+					<section id="two" class="wrapper style3 spotlights">
+						<div class="inner" style="padding-bottom: 1em;">
+							<h2>b) Career Exploration</h2>
+							<p>Exploring three security-related computing career pathways, their requirements, and how they align with my background.</p>
 						</div>
-					</section>
-				
-					<!-- Pathway 2 -->
-					<section>
-						<a href="#two" class="image"><img src="images/career-analytics.jpg" alt="Security Analytics Specialist" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h3>Pathway 2: Security Analytics Specialist</h3>
-								<ul>
-									<li><strong>Responsibilities:</strong> Filter out suspicious activities, finding and mitigating risks before the breach occurs, and generating reports to evaluate the effectiveness of the securoty policies.</li>
-									<li><strong>Technical Skills:</strong> Networking foundamentals, TCP/IP and DNS Protocol knowledge, and HTTP/HTTPS security.</li>
-									<li><strong>Personal Skills:</strong> Critical &amp; analytical thinking, able to make decisions under pressure and attention to details to look for vulnerabilities.</li>
-									<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Computer Science or Cybersecurity, familiar with SIEM tools, network security certificates such as CompTIA Security+.</li>
-									<li><strong>Possible Industries:</strong> IT Services, Banking and Manufacturing.</li>
-									<li><strong>Career Progression:</strong> Junior Analyst (alert triage &amp; log monitoring) &rarr; Analyst (deeper investigation &amp; containment) &rarr; Senior Specialist (threat hunting &amp; detection engineering) &rarr; Security Architect.</li>
-								</ul>
+
+						<!-- Pathway 1 -->
+						<section>
+							<a href="#two" class="image"><img src="images/career-dev.jpg" alt="Secure Software Developer" data-position="center center" /></a>
+							<div class="content">
+								<div class="inner">
+									<h3>Pathway 1: Secure Software Developer</h3>
+									<ul>
+										<li><strong>Responsibilities:</strong> Designing and developing security-focused software applications to protect systems against cyber attacks, including authorization and encryption.</li>
+										<li><strong>Technical Skills:</strong> Core software development, threat modeling, secure coding, and data security.</li>
+										<li><strong>Personal Skills:</strong> Continuous learning to keep up with new threats, cross-team collaboration, and critical thinking.</li>
+										<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Computer Science, Secure Software Development/Design certifications, and Cyber Secure Software Developer Certificate.</li>
+										<li><strong>Possible Industries:</strong> Cybersecurity, Healthcare &amp; Biotech, and Banking.</li>
+										<li><strong>Career Progression:</strong> Junior Developer (basic secure coding &amp; bug fixes) &rarr; Mid-Level (handle security &amp; code reviews) &rarr; Senior (threat modeling &amp; CI/CD checks) &rarr; Application Security Architect.</li>
+									</ul>
+								</div>
 							</div>
-						</div>
-					</section>
-				
-					<!-- Pathway 3 -->
-					<section>
-						<a href="#two" class="image"><img src="images/career-forensic.jpg" alt="Digital Forensic Analyst" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h3>Pathway 3: Digital Forensic Analyst</h3>
-								<ul>
-									<li><strong>Responsibilities:</strong> Recovers, preserves, analyses and presents digital evidence that was pulled from devices, networks and cloud environments in legal matters.</li>
-									<li><strong>Technical Skills:</strong> Network &amp; operating system fundamentals, and strong understanding in disk &amp; endpoint forensics, memory forensics &amp; network forensics.</li>
-									<li><strong>Personal Skills:</strong> Attention to details, continuous learning to keep up with new types of attacks, plainspoken communication &amp; report writing to present the findings to others.</li>
-									<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Digital Forensics, Cybersecurity or Computer Science, </li>
-									<li><strong>Possible Industries:</strong> Cybersecurity, Law Enforcement and Banking.</li>
-									<li><strong>Career Progression:</strong> Junior Forensics Analyst (log triage) &rarr; Digital Forensic Investigator (end-to-end disk, memory &amp; incident analysis) &rarr; Senior Forensic Examiner (handle nation-state cases &amp; act as an expert witness) &rarr; Forensic Lab Manager.</li>
-								</ul>
+						</section>
+
+						<!-- Pathway 2 -->
+						<section>
+							<a href="#two" class="image"><img src="images/career-analytics.jpg" alt="Security Analytics Specialist" data-position="center center" /></a>
+							<div class="content">
+								<div class="inner">
+									<h3>Pathway 2: Security Analytics Specialist</h3>
+									<ul>
+										<li><strong>Responsibilities:</strong> Filtering out suspicious activities, finding and mitigating risks before a breach occurs, and generating reports to evaluate the effectiveness of security policies.</li>
+										<li><strong>Technical Skills:</strong> Networking fundamentals, TCP/IP and DNS protocol knowledge, and HTTP/HTTPS security.</li>
+										<li><strong>Personal Skills:</strong> Critical &amp; analytical thinking, ability to make decisions under pressure, and attention to detail to spot vulnerabilities.</li>
+										<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Computer Science or Cybersecurity, familiarity with SIEM tools, network security certificates such as CompTIA Security+.</li>
+										<li><strong>Possible Industries:</strong> IT Services, Banking, and Manufacturing.</li>
+										<li><strong>Career Progression:</strong> Junior Analyst (alert triage &amp; log monitoring) &rarr; Analyst (deeper investigation &amp; containment) &rarr; Senior Specialist (threat hunting &amp; detection engineering) &rarr; Security Architect.</li>
+									</ul>
+								</div>
 							</div>
-						</div>
+						</section>
+
+						<!-- Pathway 3 -->
+						<section>
+							<a href="#two" class="image"><img src="images/career-forensic.jpg" alt="Digital Forensic Analyst" data-position="center center" /></a>
+							<div class="content">
+								<div class="inner">
+									<h3>Pathway 3: Digital Forensic Analyst</h3>
+									<ul>
+										<li><strong>Responsibilities:</strong> Recovering, preserving, analyzing, and presenting digital evidence pulled from devices, networks, and cloud environments in legal matters.</li>
+										<li><strong>Technical Skills:</strong> Network &amp; operating system fundamentals, and strong understanding of disk, endpoint, memory, and network forensics.</li>
+										<li><strong>Personal Skills:</strong> Attention to detail, continuous learning to keep up with new attack types, and plainspoken communication &amp; report writing to present findings.</li>
+										<li><strong>Relevant Qualifications &amp; Certifications:</strong> Bachelor degree in Digital Forensics, Cybersecurity, or Computer Science.</li>
+										<li><strong>Possible Industries:</strong> Cybersecurity, Law Enforcement, and Banking.</li>
+										<li><strong>Career Progression:</strong> Junior Forensics Analyst (log triage) &rarr; Digital Forensic Investigator (end-to-end disk, memory &amp; incident analysis) &rarr; Senior Forensic Examiner (nation-state cases &amp; expert witness) &rarr; Forensic Lab Manager.</li>
+									</ul>
+								</div>
+							</div>
+						</section>
 					</section>
-		
+
 				<!-- (c) My Selected Career and Its Relevance to Network Security -->
 					<section id="three" class="wrapper style1 fade-up">
 						<div class="inner">
-							<h2>MY SELECTED CAREER &amp; RELEVANCE TO NETWORK SECURITY</h2>
+							<h2>c) My Selected Career &amp; Relevance to Network Security</h2>
 							<p><strong>Selected Career:</strong> Secure Software Developer</p>
 							<div class="features">
 								<section>
 									<span class="icon solid major fa-compass"></span>
-									<h3>Why I Selected It </h3>
-									<p>Among the three possible career i have evaluated, <strong>Secure Software Developer</strong> aligns best with my current study which is Bachelor of Computer Science (Software Development). On top of that, i already have the hands-on experience in building my own website and mobile applications using PHP (CodeIgniter 4), Flutter, MySQL, and Firebase. Rather than only monitoring alerts after a breach such as Security Analytics or investigating incidents post-event in Digital Forensics, I want to be directly involved in building systems that prevent vulnerabilities from existing in the first place </p>
+									<h3>Why I Selected It</h3>
+									<p>Among the three careers evaluated, <strong>Secure Software Developer</strong> aligns best with my Bachelor of Computer Science (Software Development) degree. I already have hands-on experience building web and mobile applications using PHP (CodeIgniter 4), Flutter, MySQL, and Firebase. Rather than only monitoring alerts after a breach (Security Analytics) or investigating incidents post-event (Digital Forensics), I want to build systems that prevent vulnerabilities from existing in the first place.</p>
 								</section>
 								<section>
 									<span class="icon solid major fa-network-wired"></span>
 									<h3>Network Security Relevance</h3>
-									<p>Modern applications always communicate among the networks. The network security is relevant in:[TODO: API security, authentication, TLS/secure comms, segmentation, vulnerabilities, data protection.]</p>
+									<p>Modern applications constantly communicate over networks, making API security, authentication, TLS, and segmentation central to developer decisions:</p>
 									<ul>
-										<li><strong>Protecting Data in Transit:</strong> Enforcing encryption so that sensitive user data and login credentials cannot be intercepted over public or local networks.</li>
-										<li><strong>Securing Endpoints &amp; Access Control:</strong> Implement strong authentication, session management, token validation and least-privilege access rules to block unauthorized network requests.</li>
+										<li><strong>Protecting Data in Transit:</strong> Enforcing encryption so sensitive user data and login credentials cannot be intercepted over public or local networks.</li>
+										<li><strong>Securing Endpoints &amp; Access Control:</strong> Implementing strong authentication, session management, token validation, and least-privilege access rules to block unauthorized network requests.</li>
 										<li><strong>Safe Infrastructure:</strong> Managing firewalls or network segmentation properly when deploying apps to cloud servers.</li>
 									</ul>
 								</section>
@@ -162,30 +281,30 @@
 				<!-- (d) Future Prospects and Emerging Developments -->
 					<section id="four" class="wrapper style2 fade-up">
 						<div class="inner">
-							<h2>Future Prospects &amp; Emerging Developments</h2>
-							<p>Analyze at least two developments (AI, Zero Trust, cloud, post-quantum, automation, regulations).</p>
+							<h2>d) Future Prospects &amp; Emerging Developments</h2>
+							<p>Analysis of two major shifts reshaping secure software engineering: AI-assisted development and Zero Trust architecture.</p>
 							<div class="features">
 								<section>
 									<span class="icon solid major fa-robot"></span>
 									<h3>Development 1: Artificial Intelligence (AI)</h3>
-									<p><strong>How It Changes the Role:</strong> With the rise of AI, writing codes would not be a hassle anymore as it could be automated. This would change the role of a secure software developers to mostly be in reviewing, governing, and defending a much faster, agent-driven workflow.</p>
+									<p><strong>How It Changes the Role:</strong> With AI automating more code generation, a Secure Software Developer's focus shifts toward reviewing, governing, and defending a faster, agent-driven workflow.</p>
 									<p><strong>New Knowledge / Skills Needed:</strong></p>
 									<ul>
-										<li><strong>Spotting AI-specific risks:</strong> Learning how to stop tricks like prompt injection where a user fools an AI into ignoring its rules and keeping private user data out of AI tools.</li>
-										<li><strong>Checking AI output:</strong> Never blindly trusting what an AI generates, always validating and cleaning the codes before saving it to a database or showing it to users.</li>
-										<li><strong>Reviewing AI-written code:</strong> Using automated scanning tools such as Semgrep or SonarQube and careful manual code reviews to catch security flaws that AI might accidentally introduce to stop any breach from happening.</li>
+										<li><strong>Spotting AI-specific risks:</strong> Stopping prompt injection (tricking an AI into ignoring instructions) and keeping private user data out of AI tools.</li>
+										<li><strong>Checking AI output:</strong> Never blindly trusting AI-generated code; validating and sanitizing it before storing or rendering it.</li>
+										<li><strong>Reviewing AI-written code:</strong> Combining automated scanners (Semgrep, SonarQube) with careful manual code reviews to catch subtle flaws.</li>
 									</ul>
 								</section>
 								<section>
 									<span class="icon solid major fa-user-shield"></span>
 									<h3>Development 2: Adoption of Zero Trust Architecture</h3>
-										<p><strong>How it changes the career:</strong> Companies no longer rely only on firewalls to keep their system safe. Secure Software Developers must build apps using the "never trust, always verify" mechanism, which means every user, device, and API request must be checked, even inside the same network.</p>
-										<p><strong>New skills &amp; knowledge needed:</strong></p>
-										<ul>
-											<li><strong>Strong identity &amp; access control:</strong> Building apps with MFA, least-privilege permissions, and short-lived tokens so users and services only access what they truly need.</li>
-											<li><strong>Securing every connection:</strong> Encrypting all data in transit and at rest, and checking every API request rather than trusting internal traffic by default.</li>
-											<li><strong>Protecting the development pipeline:</strong> Securing third-party packages, and CI/CD tools to prevent supply-chain attacks.</li>
-										</ul>
+									<p><strong>How It Changes the Role:</strong> Organizations no longer rely solely on firewalls. Secure Software Developers must apply "never trust, always verify" to every user, device, and API request—even inside internal networks.</p>
+									<p><strong>New Knowledge / Skills Needed:</strong></p>
+									<ul>
+										<li><strong>Strong identity &amp; access control:</strong> Using MFA, least-privilege permissions, and short-lived tokens.</li>
+										<li><strong>Securing every connection:</strong> Encrypting data in transit and at rest, and verifying every API call rather than trusting internal traffic by default.</li>
+										<li><strong>Protecting the development pipeline:</strong> Securing third-party packages and CI/CD tools against supply-chain attacks.</li>
+									</ul>
 								</section>
 							</div>
 						</div>
@@ -194,8 +313,8 @@
 				<!-- (e) My Transferable Skills and Competency Gaps -->
 					<section id="five" class="wrapper style3 fade-up">
 						<div class="inner">
-							<h2> My Transferable Skills &amp; Competency Gaps</h2>
-							<p>Compare your current capabilities against your chosen career’s requirements using real evidence.</p>
+							<h2>e) My Transferable Skills &amp; Competency Gaps</h2>
+							<p>Comparison of my current capabilities against Secure Software Developer requirements using real coursework and project evidence.</p>
 							<div class="table-wrapper">
 								<table>
 									<thead>
@@ -212,29 +331,29 @@
 											<td><strong>Web &amp; Mobile Development</strong><br>(PHP/CodeIgniter 4, Flutter, Dart, HTML/CSS/JS)</td>
 											<td>Intermediate</td>
 											<td>Built the <em>SkillSwap</em> web portal and <em>ChronosWalk</em> in Android Studio.</td>
-											<td><strong>Minor:</strong>Limited hands-on experience hardening production apps against web/mobile vulnerabilities.</td>
-											<td>Need more hands-on practice hardening production apps against OWASP Top 10 flaws (XSS, CSRF, broken access control).</td>
+											<td><strong>Minor:</strong> Limited hands-on experience hardening production apps against web/mobile vulnerabilities.</td>
+											<td>More hands-on practice hardening apps against OWASP Top 10 flaws (XSS, CSRF, broken access control).</td>
 										</tr>
 										<tr>
 											<td><strong>Database &amp; Backend Data Handling</strong><br>(MySQL, Cloud Firestore, SQL)</td>
 											<td>Intermediate</td>
 											<td>Designed relational MySQL databases via phpMyAdmin and integrated Firestore with Firebase Auth in mobile projects.</td>
 											<td><strong>Minor:</strong> Lack of practice implementing encryption at rest and strict database-level access rules.</td>
-											<td>Need deeper experience with encryption at rest, strict Firestore/database security rules, and preventing SQL injection consistently.</td>
+											<td>Deeper experience with encryption at rest, strict Firestore/database security rules, and consistent SQLi prevention.</td>
 										</tr>
 										<tr>
 											<td><strong>Authentication &amp; Access Control</strong><br>(Firebase Auth, user roles)</td>
 											<td>Basic–Intermediate</td>
 											<td>Implemented separate staff/admin/patient roles in <em>MedMo</em> and login flows using Firebase Authentication.</td>
 											<td><strong>Major:</strong> No practical implementation of industry auth standards or Zero Trust patterns yet.</td>
-											<td>Need to learn industry standards like OAuth 2.0, JWT hardening, MFA, and short-lived session tokens (Zero Trust).</td>
+											<td>Learn OAuth 2.0, JWT hardening, MFA, and short-lived session tokens (Zero Trust).</td>
 										</tr>
 										<tr>
 											<td><strong>Network &amp; Cybersecurity Fundamentals</strong></td>
 											<td>Basic</td>
 											<td>Completed Computer Networking, Information Security, and the 2024 Midnight Blizzard cyberattack analysis presentation.</td>
 											<td><strong>Major:</strong> Limited practical experience securing live API traffic and testing endpoints.</td>
-											<td>Need practical experience securing APIs over TLS/HTTPS, configuring CORS, and doing hands-on vulnerability testing.</td>
+											<td>Hands-on experience enforcing TLS/HTTPS, configuring CORS, and basic vulnerability testing.</td>
 										</tr>
 										<tr>
 											<td><strong>Software Testing &amp; Secure SDLC</strong><br>(CI/CD, SAST, Code Review)</td>
@@ -248,7 +367,7 @@
 											<td>Intermediate</td>
 											<td>Collaborated in 5–6 member teams for Information Security and Cloud Computing projects; created ERDs, DFDs, and reports.</td>
 											<td><strong>Minor:</strong> Little experience writing formal threat models or communicating security trade-offs.</td>
-											<td>Practice drafting simple threat models and explaining risk/mitigation clearly to non-security teammates.</td>
+											<td>Draft simple threat models and explain risk/mitigation clearly to non-security teammates.</td>
 										</tr>
 									</tbody>
 								</table>
@@ -260,7 +379,7 @@
 					<section id="six" class="wrapper style1 fade-up">
 						<div class="inner">
 							<h2>f) My Personal Career Development Plan</h2>
-							<p>Include skills, learning activities, practical labs/projects, certifications, portfolio work, and realistic timelines.</p>
+							<p>Actionable skills, labs, certifications, and portfolio milestones mapped to realistic student timelines.</p>
 							<div class="table-wrapper">
 								<table>
 									<thead>
@@ -274,7 +393,7 @@
 									<tbody>
 										<tr>
 											<td><strong>Master OWASP Top 10 &amp; API / DB Hardening</strong></td>
-											<td>Audit my <em>SkillSwap</em> website and <em>Chronoswalk</em> mobile application against the <strong>OWASP Top 10:2025</strong> (focusing on A01 Broken Access Control, A02 Security Misconfiguration, A05 Injection, and A07 Authentication Failures).</td>
+											<td>Audit my <em>SkillSwap</em> website and <em>ChronosWalk</em> mobile application against <strong>OWASP Top 10:2025</strong> (focusing on A01 Broken Access Control, A02 Security Misconfiguration, A05 Injection, and A07 Authentication Failures).</td>
 											<td>Written security checklist + Git commits showing parameterized queries, strict role checks, and updated Firebase/Firestore security rules.</td>
 											<td>Short-Term<br>(1–3 Months)</td>
 										</tr>
@@ -285,14 +404,14 @@
 											<td>1–2 Months</td>
 										</tr>
 										<tr>
-											<td><strong>Learn Login, Token &amp; API Security Basics</strong><br></td>
+											<td><strong>Learn Login, Token &amp; API Security Basics</strong></td>
 											<td>Complete 1–2 free guided labs per week on <strong>PortSwigger Web Security Academy</strong> or <strong>TryHackMe</strong> covering HTTPS/TLS, API access control, and basic authentication flaws.</td>
 											<td>Lab completion screenshots / profile badges added to my portfolio and LinkedIn.</td>
 											<td>3–6 Months</td>
 										</tr>
 										<tr>
 											<td><strong>Practice Simple Threat Modeling</strong></td>
-											<td>Draw one simple data-flow diagram for my webiste and mobile application i have developed marking where untrusted user data enters and list 3–5 basic risks and how to prevent them.</td>
+											<td>Draw one simple data-flow diagram for my web and mobile applications marking where untrusted user data enters and listing 3–5 basic risks and mitigations.</td>
 											<td>Annotated diagram.</td>
 											<td>3–6 Months</td>
 										</tr>
@@ -311,44 +430,55 @@
 				<!-- (g) Personal Reflection -->
 					<section id="seven" class="wrapper style2 fade-up">
 						<div class="inner">
-							<h2>Personal Reflection</h2>
-							<p><strong>What I learned about my selected career:</strong> Researching the <strong>Secure Software Developer</strong> pathway showed me that this role is much more than just writing working features and fixing bugs. Developers are expected to build security into every stage of the software lifecycle, from handling authentication and encryption to reviewing AI-generated code and adapting to Zero Trust principles—rather than leaving security entirely to a separate team.</p>
-					
-							<p><strong>How my understanding of network security has changed:</strong> Previously, I mostly thought of network security as hardware-level protection like firewalls, routers, and monitoring alerts for intrusions. Through this e-portfolio, I now understand that application code directly shapes network security. Every API call, mobile-to-server request, database query, and user session travels across a network, meaning secure coding practices such as HTTPS/TLS, strict access control, and input validation are essential lines of defense.</p>
-					
-							<p><strong>Which of my existing skills can help me enter this career:</strong> My strongest transferable skills come from building full-stack web and mobile applications, specifically PHP (CodeIgniter 4), Flutter/Dart, MySQL, and Firebase through projects like <em>SkillSwap</em> and <em>ChronosWalk</em>. Alongside my programming background, my experience working in multi-member teams, designing system diagrams such as ERDs and DFDs, and documenting coursework gives me a practical foundation to start in a junior secure software developer role.</p>
-					
-							<p><strong>My most important competency gap:</strong> My biggest gap right now is practical experience with <strong>automated security testing (Secure SDLC) and industry-standard authentication</strong>. While I can build functional login flows and role-based access, I have not yet integrated automated static analysis scanners such as Semgrep or SonarQube into a CI/CD pipeline or implemented advanced Zero Trust authentication patterns in a real project.</p>
+							<h2>g) Personal Reflection</h2>
 
-							<p><strong>The first action I am personally committed to taking:</strong> Starting immediately, I am committed to auditing my  projects against a simple <strong>OWASP Top 10:2025</strong> checklist—reviewing my login roles, input handling, and database/Firestore security rules—and pushing the fixes to GitHub as concrete before-and-after evidence.</p>
+							<div class="reflection-item">
+								<p><strong>What I learned about my selected career:</strong> Researching the <strong>Secure Software Developer</strong> pathway showed me that this role is much more than writing working features and fixing bugs. Developers are expected to build security into every stage of the software lifecycle—from authentication and encryption to reviewing AI-generated code and adapting to Zero Trust principles.</p>
+							</div>
+
+							<div class="reflection-item">
+								<p><strong>How my understanding of network security has changed:</strong> Previously, I mostly thought of network security as hardware-level protection like firewalls, routers, and monitoring alerts. Through this e-portfolio, I now understand that application code directly shapes network security because every API call, mobile-to-server request, database query, and user session travels across a network.</p>
+							</div>
+
+							<div class="reflection-item">
+								<p><strong>Which of my existing skills can help me enter this career:</strong> My strongest transferable skills come from building full-stack web and mobile applications—PHP (CodeIgniter 4), Flutter/Dart, MySQL, and Firebase in <em>SkillSwap</em> and <em>ChronosWalk</em>—paired with teamwork, ERD/DFD diagramming, and technical documentation.</p>
+							</div>
+
+							<div class="reflection-item">
+								<p><strong>My most important competency gap:</strong> My biggest gap right now is practical experience with <strong>automated security testing (Secure SDLC) and industry-standard authentication</strong>—integrating static analysis scanners into CI/CD pipelines and implementing Zero Trust authentication patterns in real projects.</p>
+							</div>
+
+							<div class="reflection-item">
+								<p><strong>The first action I am personally committed to taking:</strong> Starting immediately, I am committed to auditing my projects against an <strong>OWASP Top 10:2025</strong> checklist—reviewing login roles, input handling, and database/Firestore security rules—and pushing before-and-after fixes to GitHub.</p>
+							</div>
 						</div>
 					</section>
 
 				<!-- (h) Supporting Evidence and References -->
 					<section id="eight" class="wrapper style3 fade-up">
 						<div class="inner">
-							<h2>Evidence Gallery &amp; Supporting Artifacts</h2>
+							<h2>h) Evidence Gallery &amp; Supporting Artifacts</h2>
 							<p>Visual evidence documenting my practical software projects, credentials, event participation, real market demand, and future upskilling plans for a <strong>Secure Software Developer</strong> pathway.</p>
-					
+
 							<h3>1. Mobile Application &amp; Website Projects</h3>
 							<div class="evidence-grid">
 								<figure class="evidence-card">
-									<img src="skillswap.png" alt="SkillSwap web portal">
+									<img src="images/skillswap.png" alt="SkillSwap web portal">
 									<figcaption>
 										<strong>SkillSwap Web Portal</strong>
 										<span>Side hustle bartering hub made with PHP/CodeIgniter 4 and MySQL.</span>
 									</figcaption>
 								</figure>
-					
+
 								<figure class="evidence-card">
 									<img src="images/chronos-walk.jpg" alt="Chronos Walk mobile application screens">
 									<figcaption>
 										<strong>Chronos Walk Mobile Application</strong>
-										<span>A mobile application where users can keep track of which history sites they have go that integrates Firebase and Google Maps.</span>
+										<span>Mobile application where users track visited heritage sites, integrating Firebase and Google Maps.</span>
 									</figcaption>
 								</figure>
 							</div>
-					
+
 							<h3>2. Certificates Obtained</h3>
 							<div class="evidence-grid">
 								<figure class="evidence-card">
@@ -359,47 +489,51 @@
 									</figcaption>
 								</figure>
 							</div>
-					
+
 							<h3>3. Programmes, Talks &amp; Activities Attended</h3>
 							<div class="evidence-grid">
 								<figure class="evidence-card">
 									<img src="images/utm-big-data.jpg" alt="Big Data Engineering in UTM">
 									<figcaption>
 										<strong>Big Data Engineering 5-day Workshop</strong>
-										<span>Photo from participating in Big Data Engineering 5-day Workshop—demonstrating the understanding of software, pipeline, teamwork, rapid prototyping, and presentation skills.</span>
+										<span>Participation photo demonstrating pipeline understanding, teamwork, rapid prototyping, and presentation skills.</span>
 									</figcaption>
 								</figure>
-					
+
 								<figure class="evidence-card">
 									<img src="images/gnome-asia-summit.jpg" alt="GNOME.Asia Summit 2026">
 									<figcaption>
 										<strong>GNOME.Asia Summit 2026</strong>
-										<span>Attended session covering open sources, reinforcing my awareness in open source and the network security around it.</span>
+										<span>Session covering open source ecosystems and surrounding network security considerations.</span>
 									</figcaption>
 								</figure>
 							</div>
-					
+
 							<h3>4. Actual Job Advertisements (Market Alignment)</h3>
 							<div class="evidence-grid">
 								<figure class="evidence-card">
-									<img src="images/job-1.1.png" alt="Job posting screenshot for software developer with security requirements">
-									<img src="images/job-1.2.png" alt="Job posting screenshot for software developer with security requirements">
+									<div class="evidence-thumbs">
+										<img src="images/job-1.1.png" alt="Software Engineer job posting screenshot 1">
+										<img src="images/job-1.2.png" alt="Software Engineer job posting screenshot 2">
+									</div>
 									<figcaption>
 										<strong>Software Engineer Listing</strong>
 										<span>Highlights employer demand for security skills.</span>
 									</figcaption>
 								</figure>
-					
+
 								<figure class="evidence-card">
-									<img src="images/job-2.1.png" alt="Job posting screenshot for secure software or AppSec role">
-									<img src="images/job-2.2.png" alt="Job posting screenshot for secure software or AppSec role">
+									<div class="evidence-thumbs">
+										<img src="images/job-2.1.png" alt="Security Engineer AppSec job posting screenshot 1">
+										<img src="images/job-2.2.png" alt="Security Engineer AppSec job posting screenshot 2">
+									</div>
 									<figcaption>
 										<strong>Security Engineer AppSec Role Posting</strong>
 										<span>Shows expectations around threat modeling, code review, and cloud/network safeguards.</span>
 									</figcaption>
 								</figure>
 							</div>
-					
+
 							<h3>5. Target Courses &amp; Certifications I Can Take</h3>
 							<div class="evidence-grid">
 								<figure class="evidence-card">
@@ -409,7 +543,7 @@
 										<span>Covers SDLC security, threat modeling, secure coding, and testing for developers.</span>
 									</figcaption>
 								</figure>
-					
+
 								<figure class="evidence-card">
 									<img src="images/course-portswigger.png" alt="PortSwigger Web Security Academy or ISC2 CC overview">
 									<figcaption>
@@ -430,19 +564,19 @@
 									<ul class="contact">
 										<li>
 											<h3>Email</h3>
-											<a href="mailto:alyaarosli2@gmail.com">Email</a>
+											<a href="mailto:alyaarosli2@gmail.com">alyaarosli2@gmail.com</a>
 										</li>
 										<li>
 											<h3>Social</h3>
 											<ul class="icons">
-												<li><a href="https://github.com/SnowNova7" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-												<li><a href="https://www.linkedin.com/in/alyaa-maisarah-ahmad-rosli-1986a0352?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+												<li><a href="https://github.com/SnowNova7" target="_blank" rel="noopener noreferrer" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+												<li><a href="https://www.linkedin.com/in/alyaa-maisarah-ahmad-rosli-1986a0352?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
 											</ul>
 										</li>
 									</ul>
 								</section>
 								<section>
-									<p><strong>Submission Check:</strong> Verify every <code>[TODO]</code> is replaced with personal evidence, all images in <code>images/</code> match case on GitHub Pages, and anchor links scroll cleanly.</p>
+									<p><strong>Submission Check:</strong> Confirm all image filenames and cases match <code>images/</code> on GitHub Pages, and test anchor scrolling across all sections.</p>
 								</section>
 							</div>
 						</div>
@@ -455,7 +589,7 @@
 				<div class="inner">
 					<ul class="menu">
 						<li>&copy; Alyaa Maisarah (082783). All rights reserved.</li>
-						<li>Template: <a href="http://html5up.net">HTML5 UP (Hyperspace)</a></li>
+						<li>Template: <a href="http://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP (Hyperspace)</a></li>
 					</ul>
 				</div>
 			</footer>
