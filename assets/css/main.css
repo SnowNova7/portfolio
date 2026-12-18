@@ -69,6 +69,52 @@ body.is-preload *::after {
 	transition: none !important;
 }
 
+/* Font Awesome 5/6 webfont wiring */
+@font-face {
+	font-family: "Font Awesome 5 Free";
+	font-style: normal;
+	font-weight: 900;
+	font-display: block;
+	src: url("../webfonts/fa-solid-900.woff2") format("woff2"),
+	     url("../webfonts/fa-solid-900.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Font Awesome 5 Brands";
+	font-style: normal;
+	font-weight: 400;
+	font-display: block;
+	src: url("../webfonts/fa-brands-400.woff2") format("woff2"),
+	     url("../webfonts/fa-brands-400.ttf") format("truetype");
+}
+
+.icon {
+	position: relative;
+	text-decoration: none;
+}
+
+.icon::before {
+	display: inline-block;
+	font-style: normal;
+	font-variant: normal;
+	text-rendering: auto;
+	-webkit-font-smoothing: antialiased;
+	font-family: "Font Awesome 5 Free";
+	font-weight: 900;
+}
+
+.icon.brands::before {
+	font-family: "Font Awesome 5 Brands";
+	font-weight: 400;
+}
+
+.fa-compass::before { content: "\f14e"; }
+.fa-network-wired::before { content: "\f796"; }
+.fa-robot::before { content: "\f544"; }
+.fa-user-shield::before { content: "\f505"; }
+.fa-github::before { content: "\f09b"; }
+.fa-linkedin-in::before { content: "\f0e1"; }
+
 /* Typography */
 h1, h2, h3, h4 {
 	line-height: 1.25;
@@ -157,6 +203,14 @@ code {
 .wrapper > .inner {
 	max-width: 68rem;
 	margin: 0 auto;
+	transition: opacity 0.65s ease, transform 0.65s ease;
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.wrapper.inactive > .inner {
+	opacity: 0;
+	transform: translateY(18px);
 }
 
 .fullscreen {
@@ -244,9 +298,9 @@ ul.actions {
 
 #two .career-intro-strip,
 #two.spotlights > .inner {
-	background: #F8F4F0;
+	background: #F3CBDD;
 	color: var(--ink-dark);
-	padding: 2.75rem 3.5rem 2rem;
+	padding: 3rem 3.5rem 1.75rem;
 	max-width: none;
 	width: 100%;
 }
@@ -255,6 +309,10 @@ ul.actions {
 	max-width: 68rem;
 	margin-left: auto;
 	margin-right: auto;
+}
+
+#two.spotlights > section > .image {
+	display: none;
 }
 
 .spotlights > section .image {
@@ -277,8 +335,21 @@ ul.actions {
 	padding: 2.75rem 3.25rem;
 }
 
-.spotlights > section .content > .inner {
+#two.spotlights > section > .content {
+	width: 100%;
+	flex: 1 1 100%;
+}
+
+.spotlights > section > .content > .inner {
 	max-width: 58rem;
+	transition: opacity 0.65s ease, transform 0.65s ease;
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.spotlights > section.inactive > .content > .inner {
+	opacity: 0;
+	transform: translateY(18px);
 }
 
 /* Feature Cards (Sections c & d) */
@@ -310,6 +381,7 @@ ul.actions {
 	margin-bottom: 0.85rem;
 	background: var(--plum);
 	color: var(--ink-light);
+	font-size: 1.1rem;
 }
 
 /* Tables (Sections e & f) */
@@ -445,6 +517,11 @@ ul.icons a {
 	border-radius: 50%;
 	background: var(--plum);
 	color: var(--ink-light);
+	font-size: 1.15rem;
+}
+
+ul.icons a .label {
+	display: none;
 }
 
 #footer {
