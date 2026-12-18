@@ -1,22 +1,22 @@
 @import url(fontawesome-all.min.css);
 
 /*
-	CSA30203 E-Portfolio — Nordic Fog & Slate-Pine Stylesheet
+	CSA30203 E-Portfolio — Plum & Pastel Editorial Stylesheet
 	Drop-in replacement for assets/css/main.css
 */
 
 :root {
-	--pine: #243B3A;
-	--pine-deep: #1B2E2D;
-	--mist-accent: #B8C7C6;
-	--ink-dark: #1E292A;
-	--ink-dark-soft: rgba(30, 41, 42, 0.78);
-	--ink-light: #F3F6F6;
-	--ink-light-soft: rgba(243, 246, 246, 0.86);
-	--card-light: rgba(243, 246, 246, 0.78);
-	--card-dark: rgba(243, 246, 246, 0.1);
-	--hairline-dark: rgba(30, 41, 42, 0.14);
-	--hairline-light: rgba(243, 246, 246, 0.18);
+	--plum: #624A72;
+	--plum-deep: #4D385B;
+	--lilac-accent: #C8B6E2;
+	--ink-dark: #261E2C;
+	--ink-dark-soft: rgba(38, 30, 44, 0.8);
+	--ink-light: #F8F4F0;
+	--ink-light-soft: rgba(248, 244, 240, 0.88);
+	--card-light: rgba(248, 244, 240, 0.8);
+	--card-dark: rgba(248, 244, 240, 0.12);
+	--hairline-dark: rgba(38, 30, 44, 0.14);
+	--hairline-light: rgba(248, 244, 240, 0.2);
 	--sidebar-w: 18rem;
 	--radius: 10px;
 }
@@ -59,7 +59,7 @@ body {
 	font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 	line-height: 1.65;
 	color: var(--ink-dark);
-	background: var(--pine);
+	background: var(--plum);
 	overflow-x: hidden;
 }
 
@@ -95,7 +95,7 @@ a {
 code {
 	padding: 0.15rem 0.42rem;
 	border-radius: 5px;
-	background: rgba(30, 41, 42, 0.1);
+	background: rgba(38, 30, 44, 0.1);
 	font-family: Consolas, Monaco, monospace;
 	font-size: 0.88em;
 }
@@ -108,7 +108,7 @@ code {
 	width: var(--sidebar-w);
 	height: 100vh;
 	padding: 2.25rem 1.5rem;
-	background: linear-gradient(180deg, var(--pine) 0%, var(--pine-deep) 100%);
+	background: linear-gradient(180deg, #624A72 0%, var(--plum-deep) 100%);
 	color: var(--ink-light);
 	border-right: 1px solid var(--hairline-light);
 	overflow-y: auto;
@@ -132,7 +132,7 @@ code {
 	font-weight: 700;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
-	color: rgba(243, 246, 246, 0.74);
+	color: rgba(248, 244, 240, 0.76);
 	border-left: 3px solid transparent;
 	transition: color 0.2s ease, border-color 0.2s ease, padding-left 0.2s ease;
 }
@@ -140,7 +140,7 @@ code {
 #sidebar nav a:hover,
 #sidebar nav a.active {
 	color: var(--ink-light);
-	border-left-color: var(--mist-accent);
+	border-left-color: #F3CBDD;
 	padding-left: 0.7rem;
 }
 
@@ -165,23 +165,20 @@ code {
 	align-items: center;
 }
 
-/* Nordic Fog & Slate-Pine Section Rhythm */
-#intro  { background: #ECEFEE; color: var(--ink-dark); }
-#one    { background: #D7E0DF; color: var(--ink-dark); }
-#two    { background: #9CB0B2; color: var(--ink-dark); padding: 0; }
-#three  { background: #E4EAE9; color: var(--ink-dark); }
-#four   { background: #394B52; color: var(--ink-light); }
-#five   { background: #C7D0CF; color: var(--ink-dark); }
-#six    { background: #7E949B; color: var(--ink-dark); }
-#seven  { background: #2F4240; color: var(--ink-light); }
-#eight  { background: #D7E0DF; color: var(--ink-dark); }
-#nine   { background: #ECEFEE; color: var(--ink-dark); }
+/* Requested Section Palette */
+#intro  { background: #F8F4F0; color: var(--ink-dark); }
+#one    { background: #C8B6E2; color: var(--ink-dark); }
+#two    { background: #F3CBDD; color: var(--ink-dark); padding: 0; }
+#three  { background: #A98CC3; color: var(--ink-dark); }
+#four   { background: #F8F4F0; color: var(--ink-dark); }
+#five   { background: #C8B6E2; color: var(--ink-dark); }
+#six    { background: #F3CBDD; color: var(--ink-dark); }
+#seven  { background: #A98CC3; color: var(--ink-dark); }
+#eight  { background: #F8F4F0; color: var(--ink-dark); }
+#nine   { background: #C8B6E2; color: var(--ink-dark); }
 
-#intro p, #one p, #two p, #three p, #five p, #six p, #eight p, #nine p {
+p {
 	color: var(--ink-dark-soft);
-}
-#four p, #seven p {
-	color: var(--ink-light-soft);
 }
 
 /* Intro Split */
@@ -202,8 +199,8 @@ code {
 	object-fit: cover;
 	object-position: top center;
 	border-radius: 14px;
-	border: 3px solid var(--pine);
-	box-shadow: 0 14px 28px rgba(27, 46, 45, 0.16);
+	border: 3px solid var(--plum);
+	box-shadow: 0 14px 28px rgba(98, 74, 114, 0.2);
 	display: block;
 }
 
@@ -222,8 +219,8 @@ ul.actions {
 	justify-content: center;
 	padding: 0.75rem 1.85rem;
 	border-radius: 999px;
-	border: 1.5px solid var(--pine);
-	color: var(--pine);
+	border: 1.5px solid var(--plum);
+	color: var(--plum);
 	font-size: 0.76rem;
 	font-weight: 700;
 	letter-spacing: 0.15em;
@@ -232,17 +229,8 @@ ul.actions {
 }
 
 .button:hover {
-	background: rgba(36, 59, 58, 0.1);
+	background: rgba(98, 74, 114, 0.12);
 	transform: translateY(-1px);
-}
-
-#four .button, #seven .button {
-	border-color: var(--ink-light);
-	color: var(--ink-light);
-}
-
-#four .button:hover, #seven .button:hover {
-	background: rgba(243, 246, 246, 0.14);
 }
 
 /* Spotlights (Sections a & b) */
@@ -256,7 +244,7 @@ ul.actions {
 
 #two .career-intro-strip,
 #two.spotlights > .inner {
-	background: #C7D0CF;
+	background: #F8F4F0;
 	color: var(--ink-dark);
 	padding: 2.75rem 3.5rem 2rem;
 	max-width: none;
@@ -274,7 +262,7 @@ ul.actions {
 	max-width: 32%;
 	display: block;
 	overflow: hidden;
-	background: rgba(36, 59, 58, 0.12);
+	background: rgba(98, 74, 114, 0.14);
 }
 
 .spotlights > section .image img {
@@ -309,8 +297,7 @@ ul.actions {
 }
 
 #four .features > section {
-	background: var(--card-dark);
-	border-color: var(--hairline-light);
+	background: #C8B6E2;
 }
 
 .features .icon.major {
@@ -321,7 +308,7 @@ ul.actions {
 	height: 2.6rem;
 	border-radius: 50%;
 	margin-bottom: 0.85rem;
-	background: var(--pine);
+	background: var(--plum);
 	color: var(--ink-light);
 }
 
@@ -331,7 +318,7 @@ ul.actions {
 	overflow-x: auto;
 	margin-top: 1.5rem;
 	border-radius: var(--radius);
-	background: rgba(243, 246, 246, 0.86);
+	background: rgba(248, 244, 240, 0.88);
 	border: 1px solid var(--hairline-dark);
 }
 
@@ -350,7 +337,7 @@ th, td {
 }
 
 thead th {
-	background: var(--pine);
+	background: var(--plum);
 	color: var(--ink-light);
 	font-size: 0.78rem;
 	letter-spacing: 0.08em;
@@ -358,15 +345,15 @@ thead th {
 }
 
 tbody tr:nth-child(even) {
-	background: rgba(36, 59, 58, 0.04);
+	background: rgba(98, 74, 114, 0.05);
 }
 
 /* Reflection (Section g) */
 #seven .reflection-item {
 	padding: 0.95rem 1.2rem;
 	margin-bottom: 0.85rem;
-	border-left: 3px solid var(--mist-accent);
-	background: var(--card-dark);
+	border-left: 3px solid var(--plum);
+	background: var(--card-light);
 	border-radius: 0 8px 8px 0;
 }
 
@@ -390,7 +377,7 @@ tbody tr:nth-child(even) {
 	margin: 0;
 	border-radius: var(--radius);
 	overflow: hidden;
-	background: var(--card-light);
+	background: #C8B6E2;
 	border: 1px solid var(--hairline-dark);
 	display: flex;
 	flex-direction: column;
@@ -401,7 +388,7 @@ tbody tr:nth-child(even) {
 	height: 165px;
 	object-fit: contain;
 	padding: 0.45rem;
-	background: rgba(36, 59, 58, 0.08);
+	background: rgba(98, 74, 114, 0.12);
 	display: block;
 }
 
@@ -410,14 +397,14 @@ tbody tr:nth-child(even) {
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 0.35rem;
 	padding: 0.45rem;
-	background: rgba(36, 59, 58, 0.08);
+	background: rgba(98, 74, 114, 0.12);
 }
 
 .evidence-thumbs img {
 	width: 100%;
 	height: 135px;
 	object-fit: contain;
-	background: rgba(243, 246, 246, 0.82);
+	background: rgba(248, 244, 240, 0.84);
 	display: block;
 }
 
@@ -456,7 +443,7 @@ ul.icons a {
 	width: 2.5rem;
 	height: 2.5rem;
 	border-radius: 50%;
-	background: var(--pine);
+	background: var(--plum);
 	color: var(--ink-light);
 }
 
@@ -464,7 +451,7 @@ ul.icons a {
 	margin-left: var(--sidebar-w);
 	width: calc(100% - var(--sidebar-w));
 	padding: 2rem 3.5rem;
-	background: var(--pine-deep);
+	background: #624A72;
 	color: var(--ink-light-soft);
 	border-top: 1px solid var(--hairline-light);
 }
